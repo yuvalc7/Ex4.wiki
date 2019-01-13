@@ -1,5 +1,5 @@
 
-#the automatic algorithm steps:
+# The automatic algorithm steps:
 - build Graph --> class Graph that contains vertexes and edges
 - all the fruits and edges of the boxes and the player are vertexes 
 - we added edges between 2 points If there is a straight line between them without a box  
